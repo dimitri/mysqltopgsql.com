@@ -12,7 +12,7 @@ happened, or part of how your CI pipeline loads test data every day, its
 ongoing maintenance is worth funding the same way any other piece of your
 infrastructure is.
 
-Support for pgloader — and pg_auto_failover, pgcopydb, and pgextwlist — is
-handled through [oss.theartofpostgresql.com](https://oss.theartofpostgresql.com/pgloader/):
-one subscription, tiered by how much priority your production actually
-needs.
+Maintenance of pgloader — and pg_auto_failover, pgcopydb, and pgextwlist — is
+funded through [oss.theartofpostgresql.com](https://oss.theartofpostgresql.com/pgloader/):
+one membership, funded together by the companies that run these tools,
+tiered by how much your production depends on them.
