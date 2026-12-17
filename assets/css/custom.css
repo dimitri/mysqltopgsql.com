@@ -1606,3 +1606,4 @@ body { background: var(--paper); color: var(--ink-soft); }
   transition: border-color .15s ease;
 }
 .cp-nav-price a:hover { border-color: var(--gold-soft); color: var(--gold); }
+body.oss .section .tier-annual, .section .tier-annual { font: 400 12.5px 'Lato', sans-serif; color: var(--ink-soft, #4a3b53); margin: 2px 0 0; }
