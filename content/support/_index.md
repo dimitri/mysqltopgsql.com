@@ -6,8 +6,7 @@ description: "If pgloader moved your production data, its maintenance is worth f
 ---
 
 pgloader is open source, developed in public, and free to use — that's not
-changing. But "open source" and "maintained for free forever" aren't the
-same promise. If pgloader is part of how your production migration actually
+changing. If pgloader is part of how your production migration actually
 happened, or part of how your CI pipeline loads test data every day, its
 ongoing maintenance is worth funding the same way any other piece of your
 infrastructure is.
